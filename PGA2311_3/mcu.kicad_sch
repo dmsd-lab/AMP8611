@@ -5954,6 +5954,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "or UA78M05"
+		(exclude_from_sim no)
+		(at 225.298 15.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2a7d7912-d4a5-406f-b797-c25cacf77407")
+	)
 	(text "5 mA"
 		(exclude_from_sim no)
 		(at 159.512 42.672 0)
@@ -17567,7 +17577,7 @@
 				)
 			)
 		)
-		(property "Value" "2,7k"
+		(property "Value" "1k"
 			(at 147.828 119.888 90)
 			(effects
 				(font
@@ -18169,7 +18179,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "10u"
 			(at 156.21 52.0762 0)
 			(effects
 				(font

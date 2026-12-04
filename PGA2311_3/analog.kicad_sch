@@ -13933,7 +13933,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "10u"
 			(at 267.97 36.8362 0)
 			(effects
 				(font
