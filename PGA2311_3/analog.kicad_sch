@@ -16257,8 +16257,8 @@
 				)
 			)
 		)
-		(property "Value" "10"
-			(at 110.236 139.954 90)
+		(property "Value" "100"
+			(at 110.998 139.954 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16933,7 +16933,7 @@
 				)
 			)
 		)
-		(property "Value" "10"
+		(property "Value" "100"
 			(at 97.536 72.644 90)
 			(effects
 				(font

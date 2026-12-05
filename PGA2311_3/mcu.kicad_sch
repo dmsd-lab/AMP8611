@@ -5974,6 +5974,16 @@
 		)
 		(uuid "372646f9-ccf8-4c2a-a5ce-62c603a6da8c")
 	)
+	(text "DNP if Vdd-Vo <=5V"
+		(exclude_from_sim no)
+		(at 57.404 22.098 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "37b07489-f9de-4e61-b0bb-3611a83cb8bd")
+	)
 	(text "DNP if inverter used"
 		(exclude_from_sim no)
 		(at 54.864 66.802 0)
@@ -6004,9 +6014,9 @@
 		)
 		(uuid "eddee73a-f0e3-43d8-8fa5-ac7ae2fd7944")
 	)
-	(text "backlight 15mA 3.5V"
+	(text "backlight 15mA 3.5V\nVdd-Vo 3.7V 25C"
 		(exclude_from_sim no)
-		(at 39.624 138.43 0)
+		(at 39.116 139.446 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6025,6 +6035,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "055b3643-d363-40bb-aa27-42a40a94fc76")
+	)
+	(junction
+		(at 57.15 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0862ac59-e9df-41bd-92e4-f5ea64095db8")
 	)
 	(junction
 		(at 133.35 82.55)
@@ -6205,12 +6221,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "84c778ba-447e-4cab-9787-e821e459be4a")
-	)
-	(junction
-		(at 52.07 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "857b681b-9cfb-4870-a905-49041f942c57")
 	)
 	(junction
 		(at 85.09 55.88)
@@ -7710,16 +7720,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 80.01) (xy 52.07 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b2d2dfe-e443-4743-9d81-b7ec335b03b8")
-	)
-	(wire
-		(pts
 			(xy 69.85 109.22) (xy 72.39 109.22)
 		)
 		(stroke
@@ -8090,7 +8090,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 72.39) (xy 52.07 72.39)
+			(xy 45.72 72.39) (xy 57.15 72.39)
 		)
 		(stroke
 			(width 0)
@@ -8620,6 +8620,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 78.74) (xy 57.15 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97b7ef99-8711-4791-99e7-49e5486e8aae")
+	)
+	(wire
+		(pts
 			(xy 189.23 60.96) (xy 200.66 60.96)
 		)
 		(stroke
@@ -9060,7 +9070,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 72.39) (xy 52.07 74.93)
+			(xy 57.15 72.39) (xy 57.15 73.66)
 		)
 		(stroke
 			(width 0)
@@ -9670,6 +9680,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 72.39) (xy 73.66 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e011b67a-52fe-4c2d-8147-cbaca5e2d4e6")
+	)
+	(wire
+		(pts
 			(xy 121.92 55.88) (xy 124.46 55.88)
 		)
 		(stroke
@@ -9977,16 +9997,6 @@
 			(type default)
 		)
 		(uuid "f41e04d9-b3bd-49a6-b876-174c4b999d9d")
-	)
-	(wire
-		(pts
-			(xy 52.07 72.39) (xy 73.66 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f42438a0-1852-452c-8577-223ff82b681d")
 	)
 	(wire
 		(pts
@@ -10596,7 +10606,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 52.07 81.28 0)
+		(at 57.15 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10604,7 +10614,7 @@
 		(dnp no)
 		(uuid "0319a015-9371-4964-9e74-644c411e82d0")
 		(property "Reference" "#PWR0308"
-			(at 52.07 87.63 0)
+			(at 57.15 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10613,7 +10623,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 57.912 83.058 0)
+			(at 62.992 83.058 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10622,7 +10632,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 81.28 0)
+			(at 57.15 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10631,7 +10641,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 81.28 0)
+			(at 57.15 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10640,7 +10650,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 52.07 81.28 0)
+			(at 57.15 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12152,7 +12162,7 @@
 				)
 			)
 		)
-		(property "Value" "2,7k"
+		(property "Value" "2.7k"
 			(at 132.588 89.916 90)
 			(effects
 				(font
@@ -13785,7 +13795,7 @@
 				)
 			)
 		)
-		(property "Value" "2,7k"
+		(property "Value" "2.7k"
 			(at 49.784 131.318 90)
 			(effects
 				(font
@@ -13923,8 +13933,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WH1602B"
-			(at 45.212 83.82 0)
+		(property "Value" "WH1602B-TML-CT#"
+			(at 53.848 83.566 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18789,7 +18799,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 52.07 77.47 0)
+		(at 57.15 76.2 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18798,7 +18808,7 @@
 		(fields_autoplaced yes)
 		(uuid "e55cb1c5-89b4-44c2-822c-22cae5ee24ce")
 		(property "Reference" "C305"
-			(at 54.61 76.2062 0)
+			(at 59.69 74.9362 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18807,7 +18817,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 54.61 78.7462 0)
+			(at 59.69 77.4762 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18816,7 +18826,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 52.07 77.47 0)
+			(at 57.15 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18825,7 +18835,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 52.07 77.47 0)
+			(at 57.15 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18834,7 +18844,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 52.07 77.47 0)
+			(at 57.15 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
