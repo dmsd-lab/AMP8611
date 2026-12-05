@@ -74482,7 +74482,7 @@
 		)
 	)
 	(gr_text "PREAMP2311 v.2.8\n(c) DMSDL 2026\n\n"
-		(at 30.099 67.437 90)
+		(at 59.69 74.93 0)
 		(layer "F.SilkS")
 		(uuid "82bd9672-94db-4de0-b4e6-6d4761086c10")
 		(effects
