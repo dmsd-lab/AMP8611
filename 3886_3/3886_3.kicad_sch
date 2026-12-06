@@ -2738,7 +2738,7 @@
 		)
 		(uuid "88f45783-0b76-4bb8-b700-468a68f8e398")
 	)
-	(text "Irms 1.5A\nfuse 3A, >20 A^2S"
+	(text "I 1.5A\nfuse 3.15 slow 4a fast, >=15-20 A^2S"
 		(exclude_from_sim no)
 		(at 234.696 54.864 0)
 		(effects
@@ -2798,12 +2798,6 @@
 			)
 		)
 		(uuid "fe605edc-b367-4112-8999-1b43917d71e7")
-	)
-	(junction
-		(at 143.51 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "03a106b0-acf8-4d74-aa75-1dc7deb094d9")
 	)
 	(junction
 		(at 191.77 44.45)
@@ -2876,6 +2870,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "503488bf-3219-476b-b3ed-6d8d421e12db")
+	)
+	(junction
+		(at 143.51 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "561e84fb-57bd-4e6b-b72a-baa2d362466b")
 	)
 	(junction
 		(at 248.92 147.32)
@@ -3285,7 +3285,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 129.54) (xy 143.51 151.13)
+			(xy 143.51 128.27) (xy 143.51 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3375,7 +3375,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 114.3) (xy 144.78 114.3)
+			(xy 140.97 114.3) (xy 144.78 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3435,13 +3435,23 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 121.92) (xy 140.97 129.54)
+			(xy 140.97 121.92) (xy 140.97 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "288a50c5-cdfc-441d-93b9-a6dcc0231b49")
+	)
+	(wire
+		(pts
+			(xy 143.51 128.27) (xy 144.78 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28a83ad2-caab-4b9c-98da-c9e824fd2434")
 	)
 	(wire
 		(pts
@@ -3625,16 +3635,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 114.3) (xy 143.51 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52ad4668-1d2b-4872-8941-c519f1d89e08")
-	)
-	(wire
-		(pts
 			(xy 96.52 99.06) (xy 97.79 99.06)
 		)
 		(stroke
@@ -3755,7 +3755,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 129.54) (xy 143.51 129.54)
+			(xy 140.97 128.27) (xy 143.51 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4025,16 +4025,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 114.3) (xy 140.97 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "848726b5-04f0-41e2-b46d-2b735ec1f7e3")
-	)
-	(wire
-		(pts
 			(xy 255.27 139.7) (xy 265.43 139.7)
 		)
 		(stroke
@@ -4112,16 +4102,6 @@
 			(type default)
 		)
 		(uuid "9040c448-7a1d-4aba-9242-806991c05b56")
-	)
-	(wire
-		(pts
-			(xy 143.51 124.46) (xy 143.51 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "913aeb88-9d17-49f3-a9a3-d2aea5e172d4")
 	)
 	(wire
 		(pts
@@ -4532,16 +4512,6 @@
 			(type default)
 		)
 		(uuid "bf18b170-5b4b-480f-85ab-e3a2bd095834")
-	)
-	(wire
-		(pts
-			(xy 143.51 128.27) (xy 144.78 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0014464-2680-4b17-a490-f729910a8c94")
 	)
 	(wire
 		(pts
@@ -10167,76 +10137,6 @@
 			(project "3886_1"
 				(path "/e5e4cd80-f3a6-42ed-a9b8-872499a3dd49"
 					(reference "D104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 143.51 121.92 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "55bddc65-f95f-4c0f-b1c1-313d1cad3020")
-		(property "Reference" "R116"
-			(at 146.05 120.6499 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0"
-			(at 146.05 123.1899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 143.51 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 143.51 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 143.51 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f3f73bb0-e008-426a-9ca3-003bab9885c3")
-		)
-		(pin "2"
-			(uuid "299f95f3-a0f0-432b-afea-8f4ae01e2574")
-		)
-		(instances
-			(project "3886_3"
-				(path "/e5e4cd80-f3a6-42ed-a9b8-872499a3dd49"
-					(reference "R116")
 					(unit 1)
 				)
 			)
